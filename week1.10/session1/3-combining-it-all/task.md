@@ -24,7 +24,8 @@ Hi team,
 What is the average delivery fee across all our orders? Please round it to 2 decimal places. I need the figure for a meeting.
 
 Thanks!
-
+ANS: 
+£2.37
 ---
 
 ### Email 2
@@ -37,7 +38,8 @@ Hi team,
 Drivers sometimes need to call customers. How many customers do we have with no phone number on file?
 
 Thanks!
-
+ANS:
+56
 ---
 
 ### Email 3
@@ -50,7 +52,20 @@ Hi team,
 How many restaurants do we have for each type of cuisine? I want to see if we need more of any type.
 
 Thanks!
-
+ANS:
+|American    │                    2 │
+│ Caribbean  │                    2 │
+│ Chinese    │                    2 │
+│ Greek      │                    2 │
+│ Indian     │                    4 │
+│ Italian    │                    4 │
+│ Japanese   │                    2 │
+│ Korean     │                    2 │
+│ Lebanese   │                    2 │
+│ Mexican    │                    2 │
+│ Thai       │                    2 │
+│ Turkish    │                    2 │
+│ Vietnamese │                    2 │
 ---
 
 ### Email 4
@@ -63,7 +78,8 @@ Hi team,
 The diagram says an order can have no driver. How many orders don't have a driver yet?
 
 Thanks!
-
+ANS:
+51
 ---
 
 ## Medium
